@@ -24,6 +24,54 @@
 | 번호 | 주제 | 상세 내용 | 링크 |
 | :--- | :--- | :--- | :--- |
 | 01 | FastAPI 기초 및 요청 파라미터 | Uvicorn, Endpoint, Path/Query Parameter, Query 검증 | [바로가기](fastapi/01-fastapi-basics.md) |
+| 02 | 파일 업로드와 목록 필터링 | multipart/form-data, UploadFile, 확장자 검사, 검색 조건 | [바로가기](fastapi/02-file-upload-and-filtering.md) |
+| 03 | TestClient와 pytest 활용 | TestClient, fixture, conftest, parametrize | [바로가기](fastapi/03-testclient.md) |
+| 04 | 백그라운드 작업 | BackgroundTasks, job_id, 진행 상태 조회, 재임베딩 | [바로가기](fastapi/04-background-tasks.md) |
+---
+## 🗄️ Database
+
+| 번호 | 주제 | 상세 내용 | 링크 |
+| :--- | :--- | :--- | :--- |
+| 01 | SQLAlchemy CRUD | Session, flush/commit, select 조건, JOIN | [바로가기](database/01-sqlalchemy-crud.md) |
+| 02 | 초기 데이터 적재 | Seed, 멱등성, 비밀번호 해시, AuthFailed | [바로가기](database/02-seed-data.md) |
+| 03 | Docker와 PostgreSQL | 이미지/컨테이너, Docker Compose, 볼륨, 접속 URL | [바로가기](database/03-docker-postgresql.md) |
+| 04 | Alembic과 실행 기록 | 리비전, autogenerate, runs 테이블, run_id | [바로가기](database/04-alembic-and-run-history.md) |
+---
+## 💬 LLM
+
+| 번호 | 주제 | 상세 내용 | 링크 |
+| :--- | :--- | :--- | :--- |
+| 01 | LLM 구조화 응답 | 근거 전달, 응답 스키마, JSON 추출 및 검증 | [바로가기](llm/01-structured-output.md) |
+| 02 | 골든셋 테스트 | 문항 설계, Stub 어댑터, 판정 함수, monkeypatch | [바로가기](llm/02-golden-set-testing.md) |
+| 03 | LCEL과 Runnable | Passthrough, Parallel, with_retry, with_fallbacks | [바로가기](llm/03-lcel-runnable.md) |
+---
+## 🔍 RAG
+
+| 번호 | 주제 | 상세 내용 | 링크 |
+| :--- | :--- | :--- | :--- |
+| 01 | 문서 파싱 | PDF/DOCX/HWPX/XLSX/PPTX, 표 마크다운 변환 | [바로가기](rag/01-document-parsing.md) |
+| 02 | 규정 문서 청킹 | 조항 단위 분할, 정규식, 표 유지, locator | [바로가기](rag/02-chunking.md) |
+| 03 | Upstage 문서 파싱 | OCR, API 어댑터, 로컬 파서와 비교 | [바로가기](rag/03-upstage-document-parse.md) |
+| 04 | 벡터 검색 | pgvector, 거리 연산자, HNSW 인덱스 | [바로가기](rag/04-vector-search.md) |
+| 05 | 하이브리드 검색 | BM25, RRF, Multi-Query | [바로가기](rag/05-hybrid-search.md) |
+| 06 | 정책 필터와 리랭킹 | 보안 등급, 크로스 인코더, 임계값 판정 | [바로가기](rag/06-reranking-and-policy.md) |
+| 07 | RAG 검색 평가 | 골든셋 작성, 채점 규칙, 오답 분석, 운영 | [바로가기](rag/07-rag-evaluation.md) |
+---
+## 🤖 AI Agent
+
+| 번호 | 주제 | 상세 내용 | 링크 |
+| :--- | :--- | :--- | :--- |
+| 01 | 도구 호출 | 도구 스키마, tool_use/tool_result, 호출 루프 | [바로가기](agent/01-tool-calling.md) |
+| 02 | 여러 도구와 문서 초안 | 부작용 등급, 서버 인자, 출처 유실 트러블슈팅 | [바로가기](agent/02-multi-tool-draft.md) |
+| 03 | MCP | Host/Client/Server, JSON-RPC, stdio 서버 | [바로가기](agent/03-mcp.md) |
+| 04 | LangGraph 기초 | State, Node, Edge, 조건 분기 | [바로가기](agent/04-langgraph.md) |
+| 05 | 승인 워크플로우 | interrupt, Command, checkpointer, 감사 로그 | [바로가기](agent/05-human-in-the-loop.md) |
+---
+## 🚀 Deploy
+
+| 번호 | 주제 | 상세 내용 | 링크 |
+| :--- | :--- | :--- | :--- |
+| 01 | AWS Docker 배포 | Ubuntu 설정, Swap, .env 권한, Docker Compose | [바로가기](deploy/01-aws-docker-deploy.md) |
 ---
 ## Python
 
